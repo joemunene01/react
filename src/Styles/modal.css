@@ -1,0 +1,211 @@
+/* background image layer */
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+/* dark overlay ONLY on background */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+}
+
+/* content sits above everything */
+.content-layer {
+  position: relative;
+  z-index: 2;
+}
+
+
+
+
+
+
+
+
+.custom-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  z-index: 1040;
+}
+
+.custom-backdrop.show {
+  opacity: 1;
+}
+
+
+
+/* MODAL */
+.custom-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -60%);
+  opacity: 0;
+  transition: all 0.6s ease;
+  z-index: 1050;
+  width: 400px;
+}
+
+.custom-modal.show {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+/* CONTENT (Bootstrap-like look) */
+.custom-modal .modal-content {
+  border-radius: 3px;
+  padding: 5px;
+}
+
+
+.custom-modal .modal-dialog {
+  top: 4vh !important;
+  background: transparent !important;
+
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  pointer-events: none;
+}
+
+@media screen and (max-width: 570px) {
+ .custom-modal .modal-dialog {
+    top: 1vh !important;
+    max-width: 84vw !important;
+  }
+}
+
+.custom-modal .modal-header {
+  margin: 2px;
+  padding: 0;
+  border-bottom: none;
+}
+
+.custom-modal .modal-footer {
+  margin: 5px;
+  border: none;
+  padding: 0;
+}
+
+.custom-modal .modal-body {
+  margin: 1.2px !important;
+  padding: 0;
+  background: transparent;
+}
+
+
+
+@media screen and (min-width: 570px) {
+  .custom-modal .modal-dialog,
+  .custom-modal .modal-content {
+    max-width: 28vw !important;
+  }
+}
+
+.custom-modal .custom-backdrop div p {
+  background: transparent !important;
+}
+
+
+
+
+
+
+
+
+.custom-modal .modal-title {
+  line-height: 1.5;
+
+  text-transform: uppercase !important; 
+  margin: 8px 4px !important;
+  font-size: 31px !important;
+  letter-spacing: 1.8px !important;
+  font-weight: 700 !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+@media (max-width: 576px) {
+  .custom-modal .modal-title {
+    margin: 8px 4px !important;
+    font-size: 32px !important;
+    letter-spacing: 2px !important;
+  }
+}
+@media (max-width: 420px) {
+  .custom-modal .modal-title {
+    font-size: 31px !important;
+  }
+}
+@media (max-width: 406px) {
+  .custom-modal .modal-title {
+    font-size: 30px !important;
+  }
+}
+
+.custom-modal .modal-title::after {
+  width: auto !important;
+  opacity: 0.7 !important;
+}
+
+
+
+
+/* 🔥 SHAKE ANIMATION */
+.modal-static .modal-dialog {
+  animation: zaking 0.21s;
+}
+
+@keyframes zaking {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  10%  { transform: translate(0.2px, 0.2px) rotate(0.2deg); }
+  20%  { transform: translate(0.4px, 0.4px) rotate(0.4deg); }
+  30%  { transform: translate(0.6px, 0.6px) rotate(0.6deg); }
+  40%  { transform: translate(0.8px, 0.8px) rotate(0.8deg); }
+  50%  { transform: translate(1px, 1px) rotate(1deg); }
+  60%  { transform: translate(0.8px, 0.8px) rotate(0.8deg); }
+  70%  { transform: translate(0.6px, 0.6px) rotate(0.6deg); }
+  80%  { transform: translate(0.4px, 0.4px) rotate(0.4deg); }
+  90%  { transform: translate(0.2px, 0.2px) rotate(0.2deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+
+
+
+
+
+.custom-modal .modal-body .form-group {
+  margin: 10px auto !important;
+}
+.custom-modal .modal-body .form-group:last-child {
+  margin-bottom: 10px !important;
+}
+.custom-modal .modal-body .form-group p {
+  padding: 10px 0px 5px !important;
+}
+
+.custom-modal .modal-body div p {
+  justify-content: center;
+  text-align: center !important;
+  margin: 5px auto;
+  font-size: 17px;
+  font-weight: 600;
+  padding: 5px 0;
+  color: white !important;
+  border-bottom: none;
+  border-left: none;
+  border-right: none;
+}
+.custom-modal .modal-body div:first-child p {
+  border-top: none;
+}
+.custom-modal .modal-body div p:first-child {
+  margin-top: 0 !important;
+}

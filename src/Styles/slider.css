@@ -1,0 +1,308 @@
+/* RevSlider Container */
+.rev-slider {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+/* Overlay */
+.rev-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.6) 100%);
+  z-index: 2;
+}
+
+/* Slide */
+.rev-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Background with Ken Burns effect */
+.rev-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  will-change: transform;
+}
+
+/* Content Layer */
+.rev-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  padding: 0 20px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Title */
+.rev-title {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 0;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #fff 0%, #ffd6e0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Scroll Button */
+.rev-scroll-button {
+  padding: 14px 36px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff4d6d 0%, #ff3366 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: inherit;
+}
+
+.rev-scroll-button.scrolling {
+  opacity: 0.7;
+  /* cursor: wait; */
+}
+
+.rev-scroll-button:hover:not(:disabled) {
+  transform: scale(1.05);
+  background: #ff3366;
+}
+
+.rev-scroll-button:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.rev-button-text {
+  letter-spacing: 0.5px;
+}
+
+.rev-arrow-icon {
+  font-size: 1.3rem;
+  display: inline-block;
+}
+
+/* Spinner */
+.rev-spinner {
+  display: inline-block;
+  font-size: 1.2rem;
+}
+
+/* Scroll Hint */
+.rev-scroll-hint {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.7;
+  white-space: nowrap;
+}
+
+/* Navigation Arrows */
+.rev-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  border: none;
+  font-size: 2rem;
+  font-weight: 300;
+  color: white;
+  width: 47px;
+  height: 47px;
+  border-radius:4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  z-index: 20;
+}
+
+.rev-arrow:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.4);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.rev-arrow:active:not(:disabled) {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.rev-arrow:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rev-arrow-left {
+  left: 20px;
+}
+
+.rev-arrow-right {
+  right: 20px;
+}
+
+/* Dots Navigation */
+.rev-dots-container {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 20;
+}
+
+.rev-dot {
+  height: 10px;
+  width: 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.rev-dot.active {
+  background-color: #fff;
+  width: 32px;
+}
+
+.rev-dot:hover:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.8);
+  transform: scale(1.2);
+}
+
+.rev-dot:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Progress Bar */
+.rev-progress-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background-color: #ff4d6d;
+  z-index: 20;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .rev-slider {
+    height: 70vh;
+  }
+  
+  .rev-title {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+  }
+  
+  .rev-scroll-button {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+  
+  .rev-arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 1.8rem;
+  }
+  
+  .rev-dots-container {
+    bottom: 15px;
+    gap: 8px;
+  }
+  
+  .rev-dot {
+    height: 8px;
+  }
+  
+  .rev-dot.active {
+    width: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .rev-slider {
+    height: 60vh;
+  }
+  
+  .rev-scroll-hint {
+    bottom: -40px;
+    font-size: 0.7rem;
+  }
+  
+  .rev-arrow {
+    width: 30px;
+    height: 30px;
+    font-size: 1.5rem;
+  }
+  
+  .rev-arrow-left {
+    left: 10px;
+  }
+  
+  .rev-arrow-right {
+    right: 10px;
+  }
+}
+
+/* Optional: Add smooth scrolling to the whole page */
+html {
+  scroll-behavior: auto; /* Don't interfere with custom scroll */
+}
+
+/* Animations */
+@keyframes revPulse {
+  0%, 100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Loading state animations */
+.rev-scroll-button.scrolling .rev-spinner {
+  animation: revSpin 1s linear infinite;
+}
+
+@keyframes revSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

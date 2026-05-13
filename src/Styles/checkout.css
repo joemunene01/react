@@ -1,0 +1,235 @@
+#span-test {
+  width: 100% !important;
+  border-radius: 2px !important;
+}
+
+@media (min-width: 900px) {
+  .col-lg-41 {
+    -ms-flex:0 0 28.5%;
+    flex:0 0 28.5%;
+    max-width: 28.5%;
+  }  
+  .col-lg-70 {
+    -ms-flex:0 0 70%;
+    flex:0 0 70%;
+    max-width: 70%;
+  }
+}
+
+@media (min-width: 1370px) {
+  .col-lg-41 {
+    -ms-flex:0 0 25%;
+    flex:0 0 25%;
+    max-width: 25%;
+  }  
+  .col-lg-70 {
+    -ms-flex:0 0 72%;
+    flex:0 0 72%;
+    max-width: 72%;
+  }
+}
+
+div.xzoom {
+  padding: 4px !important; 
+  background: rgba(255, 255, 255, 0.6) !important;
+  border: 2px solid rgb(37 ,84 ,104) !important;
+  margin: 2px !important;
+  border-radius: 2px !important;
+}
+@media screen and (max-width: 767px) {
+  div#chart-div {
+    margin-top: -200px !important; 
+    margin-right: -20px !important;
+  }
+
+  #chart3 {
+    margin-top: -10px !important;
+  }
+
+  #chart2 {
+    margin-top: 50px !important;
+    margin-left: 115px !important;
+  }
+}
+
+.icon-div {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin: 12px auto;
+}
+.icon-button {
+  padding: 7px 10px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+  background: #222;
+  cursor: "pointer";
+}
+.icon-button.this {
+  background: #111;
+}
+.icon-images {
+  border-radius: 50%;
+  width: 30px;
+}
+
+@media screen and (max-width: 767px) {
+  .icon-div {
+    display: flex;
+    gap: 33px;
+    justify-content: center;
+    margin: 12px auto;
+  }
+
+  .icon-images {
+    border-radius: 50%;
+    width: 33px;
+  }
+}
+
+
+#theno1 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 30px;
+  color: white;
+  word-spacing: 2px !important;
+  letter-spacing: 1.4px !important;
+  white-space: nowrap !important;
+  margin: 7px 10px !important;
+}
+@media (min-width: 1370px) {
+  #theno1 {
+    font-weight: 700;
+    font-size: 32px;
+    color: white;
+  }
+}
+@media (max-width: 576px) {
+  #theno1 {
+    font-size: 32px;
+    letter-spacing: 2px !important;
+    margin: 10px 3px !important;
+  }
+}
+@media (max-width: 420px) {
+  #theno1 {
+    font-size: 30px;
+    margin: 10px 3px !important;
+    letter-spacing: 1.8px !important;
+  }
+}
+@media (max-width: 400px) {
+  #theno1 {
+    font-size: 29.5px;
+    margin:  10px 4px !important;
+    letter-spacing: 2px !important;
+  }
+}
+@media (max-width: 374px) {
+  #theno1 {
+    font-size: 28px;
+  }
+}
+
+#crypto-logo {
+  margin: 20px 10px;
+  padding:0;
+	background-color:transparent;
+	border:0
+}
+#crypto-logo img {
+  width: 45px !important;
+  height: 45px !important;
+  border-radius: 50% !important;
+}
+
+@media (max-width: 576px) {
+  #crypto-logo {
+    margin: 15px 20px 10px;
+  }
+  #crypto-logo img {
+    width: 55px !important;
+    height: 55px !important;
+    border-radius: 50% !important;
+  }
+}
+
+
+#modal-amount {
+  font-size: 35px !important;
+  margin: 20px 10px !important;
+  letter-spacing: 2px !important;
+  word-spacing: 2px !important;
+  font-weight: 700;
+  display: flex;
+  text-align: center;
+  color: white !important;
+}
+#discountz {
+  padding: 0;
+  margin: -3px auto -10px !important;
+  border-bottom: none;
+}
+#cart-check {
+  margin: -5px 10px !important;
+  border-radius: 0 !important;
+  opacity: 0.9 !important;
+}
+
+#cart-check img {
+  width: 64px !important;
+  height: 58px !important;
+}
+
+@media (max-width: 576px) {
+  #cart-check {
+    margin: 0px 0px !important;
+  }
+
+  #cart-check img {
+    width: 64px !important;
+    height: 58px !important;
+  }
+}
+
+
+
+#omanyala {
+  margin-left: 3px !important;
+  font-weight: 700;
+  display: flex;
+  text-align: center;
+  color: white !important;
+}
+
+
+@media (max-width: 576px) {
+  #modal-amount {
+    font-size: 39px !important;
+    letter-spacing: 2.2px !important;
+    margin: 15px 15px 25px !important;
+  }
+}
+
+
+@media (max-width: 420px) {
+  #modal-amount {
+    font-size: 38px !important;
+    margin: 18px 15px 28px !important;
+  }
+}
+
+@media (max-width: 406px) {
+  #modal-amount {
+    font-size: 37px !important;
+    margin: 17px 15px 27px !important;
+  }
+}
+
+@media (max-width: 386px) {
+  #modal-amount {
+    font-size: 36px !important;
+    margin: 16px 14px 26px !important;
+  }
+}
